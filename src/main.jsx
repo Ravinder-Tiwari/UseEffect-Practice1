@@ -5,6 +5,6 @@ import App from './App.jsx'
 import Clock from './clock.jsx'
 
 createRoot(document.getElementById('root')).render(
-    <App />
-    // <Clock />
+  [  <App />,
+    <Clock />]
 )
